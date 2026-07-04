@@ -434,6 +434,21 @@ def finalize_main(path: Path) -> None:
         "funding acquisition, Z.Z. All authors have "
         "read and agreed to the published version of the manuscript.",
     )
+    set_startswith(
+        document,
+        "Data Availability Statement:",
+        "Data Availability Statement: The data analyzed in this study are publicly available "
+        "from the Open Science Framework project \"Exploring Common Trends in Online "
+        "Educational Experiments\" (https://osf.io/59shv/, accessed on 17 June 2026; "
+        "Prihar et al., 2022b). The analysis code, generated tables and figures, provenance "
+        "manifests, and quality-check scripts are available on GitHub "
+        "(https://github.com/ZidongZhou/transparent-instructional-support-screening) and "
+        "permanently archived on Zenodo at the specific-version DOI "
+        "https://doi.org/10.5281/zenodo.21185998. The submitted Supplementary Code S1 "
+        "contains the same reproducibility materials used for manuscript verification. "
+        "The original public ASSISTments/E-TRIALS source data are not redistributed in the "
+        "code archive.",
+    )
     document.save(path)
 
 

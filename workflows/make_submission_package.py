@@ -80,6 +80,7 @@ def main() -> None:
 
     source_docs = ROOT / "manuscript" / "submission_ready"
     submission_files = {
+        "Cover_Letter.docx": "Cover_Letter.docx",
         "Main_Manuscript_Submission_Ready.docx": "Manuscript.docx",
         "Main_Manuscript_Submission_Ready.pdf": "Manuscript.pdf",
         "Supplementary_Materials_Submission_Ready.docx": "Supplement.docx",

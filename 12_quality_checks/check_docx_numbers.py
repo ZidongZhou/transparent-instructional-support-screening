@@ -87,6 +87,8 @@ def main() -> None:
         ("Pan et al., 2024", "2024 learning analytics citation"),
         ("https://doi.org/10.1016/j.caeai.2024.100306", "AI ethics reference DOI"),
         ("https://doi.org/10.18608/jla.2023.8093", "learning analytics reference DOI"),
+        ("https://doi.org/10.5281/zenodo.21185998", "Zenodo code archive DOI"),
+        ("https://github.com/ZidongZhou/transparent-instructional-support-screening", "GitHub code repository"),
         ("validation, Z.Z., K.G., and C.L.", "fourth-author validation contribution"),
         ("prioritized for further evaluation or pilot support", "non-deployment introduction wording"),
         ("platform log data can inform instructional action", "platform-log wording"),

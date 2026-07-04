@@ -12,4 +12,8 @@ authors:
   - family-names: Liu
     given-names: Cheng
 year: 2026
-version: "1.0-submission-ready"
+version: "v1.0.0-submission"
+doi: "10.5281/zenodo.21185998"
+url: "https://doi.org/10.5281/zenodo.21185998"
+repository-code: "https://github.com/ZidongZhou/transparent-instructional-support-screening"
+date-released: "2026-07-04"
