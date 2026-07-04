@@ -174,7 +174,7 @@ The submission-ready formal settings are 300 policy/bootstrap draws, 500 fixed-p
 The analysis code and reproducibility archive are available at:
 
 - GitHub: https://github.com/ZidongZhou/transparent-instructional-support-screening
-- Zenodo specific-version DOI: https://doi.org/10.5281/zenodo.21185998
+- Zenodo specific-version DOI: https://doi.org/10.5281/zenodo.21186391
 
 The submitted Supplementary Code S1 archive contains the same reproducibility materials used for manuscript verification. The original public ASSISTments/E-TRIALS source data are not redistributed in this archive; see the data-requirement section above for the public OSF source location and rerun instructions.
 
@@ -184,4 +184,4 @@ Please cite the manuscript, dataset, and code repository when using this analysi
 
 - Prihar, E., Syed, M., Ostrow, K., Shaw, S., Sales, A., & Heffernan, N. (2022). Exploring common trends in online educational experiments. In A. Mitrovic & N. Bosch (Eds.), *Proceedings of the 15th International Conference on Educational Data Mining* (pp. 27-38). International Educational Data Mining Society.
 - Prihar, E., Syed, M., Ostrow, K., Shaw, S., Sales, A., & Heffernan, N. (2022). Exploring common trends in online educational experiments [Data set]. Open Science Framework.
-- Zhou, Z., Meng, Y., Gao, K., & Liu, C. (2026). *Transparent Screening of Instructional Support Needs in Online Learning: Evidence from ASSISTments/E-TRIALS Experiments* [Supplementary code archive]. Zenodo. https://doi.org/10.5281/zenodo.21185998
+- Zhou, Z., Meng, Y., Gao, K., & Liu, C. (2026). *Transparent Screening of Instructional Support Needs in Online Learning: Evidence from ASSISTments/E-TRIALS Experiments* [Supplementary code archive]. Zenodo. https://doi.org/10.5281/zenodo.21186391

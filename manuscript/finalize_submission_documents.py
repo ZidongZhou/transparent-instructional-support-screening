@@ -444,7 +444,7 @@ def finalize_main(path: Path) -> None:
         "manifests, and quality-check scripts are available on GitHub "
         "(https://github.com/ZidongZhou/transparent-instructional-support-screening) and "
         "permanently archived on Zenodo at the specific-version DOI "
-        "https://doi.org/10.5281/zenodo.21185998. The submitted Supplementary Code S1 "
+        "https://doi.org/10.5281/zenodo.21186391. The submitted Supplementary Code S1 "
         "contains the same reproducibility materials used for manuscript verification. "
         "The original public ASSISTments/E-TRIALS source data are not redistributed in the "
         "code archive.",
