@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "bootstrap_draws": 300,
+  "permutation_draws": 500,
+  "random_allocation_replicates": 1000,
+  "refit_each_permutation_draws": 200,
+  "repeated_split_draws": 100,
+  "policy_workflow": "strict train/policy/evaluation split by student_id; CATE and nuisance trained on train split only",
+  "formal_manuscript_output": true,
+  "revision": "submission_ready_robustness_revision"
+}

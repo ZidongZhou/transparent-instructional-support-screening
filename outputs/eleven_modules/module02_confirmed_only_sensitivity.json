@@ -1,0 +1,45 @@
+{
+  "module": 2,
+  "status": "completed",
+  "results": [
+    {
+      "effect": 0.19712180763411832,
+      "se": 0.02696567148613123,
+      "ci_low": 0.14425809410415757,
+      "ci_high": 0.24998552116407907,
+      "p_value": 3.063138532565062e-13,
+      "n": 5366,
+      "k_pair": 19,
+      "k_experiment": 9,
+      "sample": "full_recorded_direction",
+      "students": 3236,
+      "judgment": "reasonable_positive"
+    },
+    {
+      "effect": 0.2049955477478448,
+      "se": 0.03610898674066156,
+      "ci_low": 0.13419459304676778,
+      "ci_high": 0.2757965024489218,
+      "p_value": 1.5008949138209154e-08,
+      "n": 3004,
+      "k_pair": 11,
+      "k_experiment": 5,
+      "sample": "independently_supported_only",
+      "students": 2087,
+      "judgment": "reasonable_positive"
+    },
+    {
+      "effect": 0.1872459829959728,
+      "se": 0.040554100208640205,
+      "ci_low": 0.10772050023859261,
+      "ci_high": 0.266771465753353,
+      "p_value": 4.0990911246523075e-06,
+      "n": 2362,
+      "k_pair": 8,
+      "k_experiment": 4,
+      "sample": "manual_confirmation_required_only",
+      "students": 1703,
+      "judgment": "reasonable_positive"
+    }
+  ]
+}

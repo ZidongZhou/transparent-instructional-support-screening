@@ -1,0 +1,18 @@
+{
+  "processed_rows": 76921,
+  "processed_pairs": 26,
+  "taxonomy_rows": 9,
+  "required_pairs_missing_from_taxonomy": [],
+  "taxonomy_pairs_not_in_processed": [],
+  "main_pairs_observed": [
+    "Answer Only vs. Example",
+    "Answer Only vs. Hint",
+    "Answer Only vs. Scaffolding",
+    "Answer Only vs. Video Example",
+    "Answer Only vs. Video Scaffolding"
+  ],
+  "main_pairs_missing_in_processed": [],
+  "appendix_pairs_observed": [
+    "Answer Only vs. Explanation"
+  ]
+}

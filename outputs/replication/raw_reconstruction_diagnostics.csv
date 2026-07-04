@@ -1,0 +1,90 @@
+experiment_id,status,dependent_measure,pair_count,raw_student_rows,documented_student_rows
+PSA25TA,ok,posttest,1.0,865.0,847.0
+PSA29FC,ok,posttest,1.0,378.0,372.0
+PSA2KKV,ok,posttest,1.0,224.0,89.0
+PSA2KKZ,no_pair_specs,,,,
+PSA2KMP,ok,posttest,1.0,2679.0,1993.0
+PSA2KMQ,ok,posttest,1.0,1285.0,356.0
+PSA2KNM,ok,posttest,1.0,1900.0,1437.0
+PSA2KNP,ok,posttest,1.0,480.0,399.0
+PSA2KNR,ok,posttest,1.0,2073.0,2038.0
+PSA2KNW,no_pair_specs,,,,
+PSA2KNX,no_pair_specs,,,,
+PSA2KP9,no_pair_specs,,,,
+PSA2KPT,no_pair_specs,,,,
+PSA2KPV,ok,posttest,1.0,1120.0,752.0
+PSA2KQB,ok,posttest,1.0,319.0,319.0
+PSA4MS2,no_pair_specs,,,,
+PSA52JK,ok,posttest,1.0,2347.0,2345.0
+PSA55VC,ok,posttest,1.0,1726.0,1725.0
+PSA59TP,ok,posttest,5.0,2591.0,2565.0
+PSA59TQ,ok,posttest,1.0,1848.0,1790.0
+PSA59VC,ok,posttest,1.0,2111.0,2109.0
+PSA6DUN,no_pair_specs,,,,
+PSA7GUA,ok,posttest,1.0,1846.0,1760.0
+PSA98J7,ok,posttest,2.0,2511.0,2490.0
+PSA9XWV,ok,posttest,1.0,548.0,534.0
+PSABANRN,no_pair_specs,,,,
+PSABARYW,no_pair_specs,,,,
+PSABCXRT,no_pair_specs,,,,
+PSABF5JC,no_pair_specs,,,,
+PSAGF4,ok,problems to mastery,1.0,1771.0,1768.0
+PSAH9CV,ok,problems to mastery,1.0,191.0,191.0
+PSAHQV,ok,problems to mastery,1.0,5307.0,5307.0
+PSAJ2EE,no_pair_specs,,,,
+PSAJ43P,no_pair_specs,,,,
+PSAJ4YN,no_pair_specs,,,,
+PSAJ4ZU,no_pair_specs,,,,
+PSAJ4ZZ,no_pair_specs,,,,
+PSAJDQG,ok,problems to mastery,1.0,16.0,16.0
+PSAJDQJ,no_pair_specs,,,,
+PSAJJXN,ok,problems to mastery,1.0,34.0,34.0
+PSAJVP8,no_pair_specs,,,,
+PSAJVPW,no_pair_specs,,,,
+PSAJY7C,no_pair_specs,,,,
+PSAKUSU,ok,problems to mastery,1.0,1214.0,990.0
+PSAM4NK,no_pair_specs,,,,
+PSAMC2V,no_pair_specs,,,,
+PSAMGHG,missing_raw_zip,,,,
+PSAMQJD,missing_raw_zip,,,,
+PSAMR8Z,no_pair_specs,,,,
+PSAQJFP,no_pair_specs,,,,
+PSAR5JG,ok,problem set correctness,1.0,583.0,362.0
+PSAR9Y9,ok,problems to mastery,1.0,1312.0,1280.0
+PSARZX2,ok,problem set correctness,2.0,474.0,412.0
+PSAS25R,no_pair_specs,,,,
+PSASA4B,ok,posttest,1.0,423.0,402.0
+PSASA67,no_pair_specs,,,,
+PSASDZY,ok,problems to mastery,1.0,503.0,492.0
+PSASRKH,ok,problems to mastery,2.0,840.0,374.0
+PSATNB2,ok,problems to mastery,4.0,2183.0,1048.0
+PSATNCQ,ok,problems to mastery,2.0,372.0,188.0
+PSATP2Z,no_pair_specs,,,,
+PSATZEJ,ok,problems to mastery,4.0,2742.0,2119.0
+PSAU4JD,ok,problem set correctness,2.0,642.0,554.0
+PSAU5XF,no_pair_specs,,,,
+PSAU6Y4,ok,problems to mastery,2.0,586.0,271.0
+PSAU7GZ,ok,problems to mastery,5.0,229.0,158.0
+PSAU85Y,ok,problems to mastery,2.0,629.0,328.0
+PSAU88D,ok,problems to mastery,5.0,952.0,560.0
+PSAUK57,ok,problems to mastery,5.0,1183.0,734.0
+PSAUKPM,ok,problems to mastery,1.0,372.0,372.0
+PSAUKPR,no_pair_specs,,,,
+PSAUTWT,ok,completion,5.0,1056.0,1018.0
+PSAUTWU,ok,problem set correctness,2.0,1151.0,1011.0
+PSAUUKY,ok,problem set correctness,2.0,1807.0,1511.0
+PSAV89B,ok,problems to mastery,1.0,1733.0,1730.0
+PSAVDFE,no_pair_specs,,,,
+PSAVK69,no_pair_specs,,,,
+PSAVTMK,ok,posttest,6.0,1282.0,1279.0
+PSAWHF4,ok,problems to mastery,2.0,1455.0,1150.0
+PSAWU6Z,ok,problems to mastery,1.0,970.0,969.0
+PSAXBAF,ok,posttest,1.0,48.0,48.0
+PSAXD6K,no_pair_specs,,,,
+PSAXJC2,ok,posttest,6.0,46.0,45.0
+PSAXP7W,ok,posttest,1.0,64.0,0.0
+PSAXTEE,no_pair_specs,,,,
+PSAYCFH,no_pair_specs,,,,
+PSAZ2G4,ok,posttest,1.0,186.0,0.0
+PSAZ5HX,no_pair_specs,,,,
+PSAZGQM,ok,posttest,6.0,336.0,329.0

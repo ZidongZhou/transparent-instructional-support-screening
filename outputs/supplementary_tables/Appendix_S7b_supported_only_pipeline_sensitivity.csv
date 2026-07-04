@@ -1,0 +1,10 @@
+component,estimate,ci_low,ci_high,n,details
+ATE,0.2049955477478448,0.1125570638477872,0.2974340316479023,3004,"experiment-pair FE, student-clustered SE"
+student_prior_interaction,-0.082051547711892,-0.1543806369683649,-0.0097224584554192,3004,treatment by student prior correctness
+completion_process,-0.0530971114200676,-0.0993446419950742,-0.006849580845061,3004,assignment completion as process outcome
+policy_20pct_random_expected,0.0653513656767892,,,745,AIPW gain versus treat-none on supported-only evaluation split
+policy_20pct_low_prior,0.1329215218947669,,,745,AIPW gain versus treat-none on supported-only evaluation split
+policy_20pct_low_class,0.1082403861618467,,,745,AIPW gain versus treat-none on supported-only evaluation split
+policy_20pct_combined_low_student_class,0.1153769804984799,,,745,AIPW gain versus treat-none on supported-only evaluation split
+policy_20pct_opportunity_zone_priority,0.1009699469700863,,,745,AIPW gain versus treat-none on supported-only evaluation split
+policy_20pct_ml_targeted,0.1354667169703207,,,745,AIPW gain versus treat-none on supported-only evaluation split

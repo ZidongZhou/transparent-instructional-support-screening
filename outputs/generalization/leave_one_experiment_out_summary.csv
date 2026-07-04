@@ -1,0 +1,2 @@
+method,budget,analysis_sample,coding_assumption_dependent,heldout_experiments,mean_incremental_gain,median_incremental_gain,positive_share,estimator_note
+dr_rf,0.2,primary direction-confirmed,False,5,0.07519322942834622,0.05217645132718601,0.8,LOEO is a cross-experiment robustness analysis using IPW; bootstrap CIs are within held-out experiment when available.

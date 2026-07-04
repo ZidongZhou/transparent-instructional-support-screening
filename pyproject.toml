@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assistments-transparent-support-screening"
+version = "0.2.0"
+description = "Transparent retrospective screening of instructional support needs in ASSISTments/E-TRIALS experiments"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "Zidong Zhou"},
+  {name = "Yue Meng"},
+  {name = "Kun Gao"},
+  {name = "Cheng Liu"},
+]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scipy>=1.9",
+  "statsmodels>=0.13",
+  "matplotlib>=3.6",
+  "scikit-learn>=1.1",
+  "xgboost>=1.6",
+  "lightgbm>=3.3",
+  "python-docx>=1.1",
+  "Pillow>=10.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,8 @@
+{
+  "mode": "full",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "provenance_manifest": "outputs/provenance_manifest.csv",
+  "hash_manifest": "outputs/hash_manifest.csv"
+}

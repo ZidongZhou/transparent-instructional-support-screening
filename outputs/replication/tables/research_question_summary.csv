@@ -1,0 +1,27 @@
+independent_measure_pair,row_count,unique_students,experiment_count,treatment_fraction
+No Choice vs. Choice,12789,10801,9,0.49863163656267107
+Non-Motivational vs. Motivational,12243,10140,14,0.58147512864494
+Non-Adaptive vs. Adaptive,7754,7036,9,0.49754965179262317
+No Feedback vs. Common Wrong Answer Feedback,7046,6883,2,0.4973034345728073
+Multiple Choice vs. Fill-In,4057,4017,2,0.49297510475720974
+Problems Required for Mastery_No_Choice vs. Problems Required for Mastery_Choice,3576,3558,2,0.48965324384787473
+Problem Difficulty_No_Choice vs. Problem Difficulty_Choice,3468,2954,4,0.5100922722029988
+Video or Text_No_Choice vs. Video or Text_Choice,3261,3261,2,0.49371358478994176
+Text vs. Video,2492,2372,5,0.4967897271268058
+Text Color_No_Choice vs. Text Color_Choice,2484,2484,1,0.5020128824476651
+3 PTM vs. 4 PTM,2030,1994,5,0.4921182266009852
+Answer Only vs. Scaffolding,2010,1874,7,0.5462686567164179
+3 PTM vs. 5 PTM,1683,1653,4,0.49435531788472964
+4 PTM vs. 5 PTM,1681,1661,4,0.49494348602022603
+No Emotion vs. Emotion,1211,1211,2,0.7663088356729976
+2 PTM vs. 3 PTM,1192,1192,4,0.4865771812080537
+Answer Only vs. Hint,1192,1110,5,0.5125838926174496
+2 PTM vs. 4 PTM,1165,1165,4,0.47467811158798284
+Scaffolding vs. Video Scaffolding,1078,1051,3,0.48794063079777367
+Hint vs. Video Hint,1056,1056,1,0.5066287878787878
+Answer Only vs. Video Scaffolding,1033,1006,3,0.5091965150048403
+2 PTM vs. 5 PTM,846,846,3,0.483451536643026
+Answer Only vs. Example,765,727,3,0.4666666666666667
+Answer Only vs. Video Example,366,366,1,0.48360655737704916
+Example vs. Video Example,358,358,1,0.49441340782122906
+Answer Only vs. Explanation,85,85,1,0.47058823529411764

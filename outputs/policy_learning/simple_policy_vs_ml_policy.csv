@@ -1,0 +1,5 @@
+policy_value,incremental_gain_vs_none,treat_all_value,treat_none_value,treatment_share,estimator,policy,policy_family,budget,n_treated,evaluation,tree_fidelity_to_ml_targeting,tree_comparison_type
+-0.15344738894429094,0.0892096540684697,0.08409978537118604,-0.24265704301276064,0.2,AIPW,budget_matched_policy_tree,policy_tree,0.2,149.0,strict_heldout_student_group_split,0.8120805369127517,budget-matched top-k using tree probability scores
+-0.10719032604243987,0.13546671697032076,0.08409978537118604,-0.24265704301276064,0.2,AIPW,ml_targeted_same_budget,ml_targeted,0.2,149.0,strict_heldout_student_group_split,0.8120805369127517,budget-matched top-k using tree probability scores
+-0.12101151035913371,0.12164553265362693,0.08409978537118604,-0.24265704301276064,0.2,AIPW,low_prior_same_budget,low_prior,0.2,149.0,strict_heldout_student_group_split,0.8120805369127517,budget-matched top-k using tree probability scores
+-0.1773056773359713,0.06535136567678934,0.08409978537118604,-0.24265704301276064,0.2,AIPW,random_expected_same_budget,random,0.2,149.0,strict_heldout_student_group_split,0.8120805369127517,budget-matched top-k using tree probability scores

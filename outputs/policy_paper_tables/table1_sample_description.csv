@@ -1,0 +1,5 @@
+sample,rows,unique_students,experiments,research_question_pairs,experiment_pair_records,analytic_role
+full_processed,76921,30408,50,26,101,Context and reconstruction audit
+expanded_recorded_direction_support_sample,5366,3236,9,5,19,Secondary expanded recorded-direction reconstruction
+primary_direction_confirmed_support_sample,3004,2087,5,5,11,Primary causal analysis sample
+manual_confirmation_required_exploratory_subset,2362,1703,4,4,8,Exploratory consistency check; not primary identification evidence

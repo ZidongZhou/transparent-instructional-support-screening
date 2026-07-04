@@ -1,0 +1,19 @@
+|--- num__student_prior_skill_builder_percent_completed <= -1.06
+|   |--- num__class_prior_median_first_response_time <= 0.35
+|   |   |--- num__student_prior_average_correctness <= 0.13
+|   |   |   |--- class: 1
+|   |   |--- num__student_prior_average_correctness >  0.13
+|   |   |   |--- class: 0
+|   |--- num__class_prior_median_first_response_time >  0.35
+|   |   |--- class: 0
+|--- num__student_prior_skill_builder_percent_completed >  -1.06
+|   |--- num__class_age_in_days <= 0.84
+|   |   |--- num__student_prior_average_correctness <= -1.57
+|   |   |   |--- class: 0
+|   |   |--- num__student_prior_average_correctness >  -1.57
+|   |   |   |--- class: 0
+|   |--- num__class_age_in_days >  0.84
+|   |   |--- num__class_prior_completed_problem_count <= 0.01
+|   |   |   |--- class: 1
+|   |   |--- num__class_prior_completed_problem_count >  0.01
+|   |   |   |--- class: 0

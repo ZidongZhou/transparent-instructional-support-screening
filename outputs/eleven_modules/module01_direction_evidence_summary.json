@@ -1,0 +1,17 @@
+{
+  "module": 1,
+  "status": "completed",
+  "records": 19,
+  "summary": [
+    {
+      "evidence_grade": "B_public_condition_metadata",
+      "experiment_pair_records": 11,
+      "rows": 3004
+    },
+    {
+      "evidence_grade": "C_recorded_pair_label_requires_protocol_confirmation",
+      "experiment_pair_records": 8,
+      "rows": 2362
+    }
+  ]
+}

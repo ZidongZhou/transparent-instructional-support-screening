@@ -1,0 +1,34 @@
+experiment_id,independent_measure_pair,analysis_split,n_rows,n_students,n_treated_observed,n_control_observed,has_both_observed_conditions
+PSAR5JG,Answer Only vs. Scaffolding,evaluation,86,86,61.0,25.0,True
+PSAR5JG,Answer Only vs. Scaffolding,policy,77,77,51.0,26.0,True
+PSAR5JG,Answer Only vs. Scaffolding,train,195,195,127.0,68.0,True
+PSASRKH,Answer Only vs. Hint,evaluation,55,55,30.0,25.0,True
+PSASRKH,Answer Only vs. Hint,policy,69,69,31.0,38.0,True
+PSASRKH,Answer Only vs. Hint,train,109,109,69.0,40.0,True
+PSASRKH,Answer Only vs. Scaffolding,evaluation,66,66,41.0,25.0,True
+PSASRKH,Answer Only vs. Scaffolding,policy,74,74,36.0,38.0,True
+PSASRKH,Answer Only vs. Scaffolding,train,102,102,62.0,40.0,True
+PSATNCQ,Answer Only vs. Hint,evaluation,37,37,19.0,18.0,True
+PSATNCQ,Answer Only vs. Hint,policy,23,23,11.0,12.0,True
+PSATNCQ,Answer Only vs. Hint,train,70,70,36.0,34.0,True
+PSATNCQ,Answer Only vs. Scaffolding,evaluation,31,31,13.0,18.0,True
+PSATNCQ,Answer Only vs. Scaffolding,policy,33,33,21.0,12.0,True
+PSATNCQ,Answer Only vs. Scaffolding,train,58,58,24.0,34.0,True
+PSAU88D,Answer Only vs. Hint,evaluation,59,59,31.0,28.0,True
+PSAU88D,Answer Only vs. Hint,policy,75,75,47.0,28.0,True
+PSAU88D,Answer Only vs. Hint,train,127,127,58.0,69.0,True
+PSAU88D,Answer Only vs. Scaffolding,evaluation,67,67,39.0,28.0,True
+PSAU88D,Answer Only vs. Scaffolding,policy,63,63,35.0,28.0,True
+PSAU88D,Answer Only vs. Scaffolding,train,155,155,86.0,69.0,True
+PSAU88D,Answer Only vs. Video Scaffolding,evaluation,68,68,40.0,28.0,True
+PSAU88D,Answer Only vs. Video Scaffolding,policy,58,58,30.0,28.0,True
+PSAU88D,Answer Only vs. Video Scaffolding,train,137,137,68.0,69.0,True
+PSAUK57,Answer Only vs. Example,evaluation,91,91,41.0,50.0,True
+PSAUK57,Answer Only vs. Example,policy,91,91,44.0,47.0,True
+PSAUK57,Answer Only vs. Example,train,188,188,96.0,92.0,True
+PSAUK57,Answer Only vs. Hint,evaluation,92,92,42.0,50.0,True
+PSAUK57,Answer Only vs. Hint,policy,95,95,48.0,47.0,True
+PSAUK57,Answer Only vs. Hint,train,187,187,95.0,92.0,True
+PSAUK57,Answer Only vs. Video Example,evaluation,93,93,43.0,50.0,True
+PSAUK57,Answer Only vs. Video Example,policy,94,94,47.0,47.0,True
+PSAUK57,Answer Only vs. Video Example,train,179,179,87.0,92.0,True

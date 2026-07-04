@@ -1,0 +1,14 @@
+{
+  "module": 4,
+  "status": "completed",
+  "random_effects_meta": {
+    "effect": 0.19458806037925866,
+    "se": 0.045400765374075225,
+    "ci_low": 0.10560256024607122,
+    "ci_high": 0.2835735605124461,
+    "tau2": 0.010197492604165012,
+    "I2": 0.5959745108745217,
+    "k": 9
+  },
+  "judgment": "reasonable_positive"
+}

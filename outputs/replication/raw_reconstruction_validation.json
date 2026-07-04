@@ -1,0 +1,176 @@
+{
+  "reconstructed_rows": 77207,
+  "reconstructed_experiments": 50,
+  "reconstructed_unique_students": 30507,
+  "reconstructed_pairs": 26,
+  "official_processed_found": true,
+  "official_rows": 76921,
+  "official_experiments": 50,
+  "official_unique_students": 30408,
+  "official_pairs": 26,
+  "matched_key_rows": 76921,
+  "reconstructed_extra_key_rows": 286,
+  "official_missing_from_reconstruction_key_rows": 0,
+  "pair_count_max_abs_difference": 53,
+  "pair_counts": [
+    {
+      "independent_measure_pair": "2 PTM vs. 3 PTM",
+      "official_n": 1192,
+      "reconstructed_n": 1196,
+      "difference": 4
+    },
+    {
+      "independent_measure_pair": "2 PTM vs. 4 PTM",
+      "official_n": 1165,
+      "reconstructed_n": 1168,
+      "difference": 3
+    },
+    {
+      "independent_measure_pair": "2 PTM vs. 5 PTM",
+      "official_n": 846,
+      "reconstructed_n": 849,
+      "difference": 3
+    },
+    {
+      "independent_measure_pair": "3 PTM vs. 4 PTM",
+      "official_n": 2030,
+      "reconstructed_n": 2035,
+      "difference": 5
+    },
+    {
+      "independent_measure_pair": "3 PTM vs. 5 PTM",
+      "official_n": 1683,
+      "reconstructed_n": 1686,
+      "difference": 3
+    },
+    {
+      "independent_measure_pair": "4 PTM vs. 5 PTM",
+      "official_n": 1681,
+      "reconstructed_n": 1685,
+      "difference": 4
+    },
+    {
+      "independent_measure_pair": "Answer Only vs. Example",
+      "official_n": 765,
+      "reconstructed_n": 767,
+      "difference": 2
+    },
+    {
+      "independent_measure_pair": "Answer Only vs. Explanation",
+      "official_n": 85,
+      "reconstructed_n": 86,
+      "difference": 1
+    },
+    {
+      "independent_measure_pair": "Answer Only vs. Hint",
+      "official_n": 1192,
+      "reconstructed_n": 1194,
+      "difference": 2
+    },
+    {
+      "independent_measure_pair": "Answer Only vs. Scaffolding",
+      "official_n": 2010,
+      "reconstructed_n": 2019,
+      "difference": 9
+    },
+    {
+      "independent_measure_pair": "Answer Only vs. Video Example",
+      "official_n": 366,
+      "reconstructed_n": 367,
+      "difference": 1
+    },
+    {
+      "independent_measure_pair": "Answer Only vs. Video Scaffolding",
+      "official_n": 1033,
+      "reconstructed_n": 1035,
+      "difference": 2
+    },
+    {
+      "independent_measure_pair": "Example vs. Video Example",
+      "official_n": 358,
+      "reconstructed_n": 359,
+      "difference": 1
+    },
+    {
+      "independent_measure_pair": "Hint vs. Video Hint",
+      "official_n": 1056,
+      "reconstructed_n": 1058,
+      "difference": 2
+    },
+    {
+      "independent_measure_pair": "Multiple Choice vs. Fill-In",
+      "official_n": 4057,
+      "reconstructed_n": 4070,
+      "difference": 13
+    },
+    {
+      "independent_measure_pair": "No Choice vs. Choice",
+      "official_n": 12789,
+      "reconstructed_n": 12830,
+      "difference": 41
+    },
+    {
+      "independent_measure_pair": "No Emotion vs. Emotion",
+      "official_n": 1211,
+      "reconstructed_n": 1219,
+      "difference": 8
+    },
+    {
+      "independent_measure_pair": "No Feedback vs. Common Wrong Answer Feedback",
+      "official_n": 7046,
+      "reconstructed_n": 7075,
+      "difference": 29
+    },
+    {
+      "independent_measure_pair": "Non-Adaptive vs. Adaptive",
+      "official_n": 7754,
+      "reconstructed_n": 7804,
+      "difference": 50
+    },
+    {
+      "independent_measure_pair": "Non-Motivational vs. Motivational",
+      "official_n": 12243,
+      "reconstructed_n": 12296,
+      "difference": 53
+    },
+    {
+      "independent_measure_pair": "Problem Difficulty_No_Choice vs. Problem Difficulty_Choice",
+      "official_n": 3468,
+      "reconstructed_n": 3488,
+      "difference": 20
+    },
+    {
+      "independent_measure_pair": "Problems Required for Mastery_No_Choice vs. Problems Required for Mastery_Choice",
+      "official_n": 3576,
+      "reconstructed_n": 3583,
+      "difference": 7
+    },
+    {
+      "independent_measure_pair": "Scaffolding vs. Video Scaffolding",
+      "official_n": 1078,
+      "reconstructed_n": 1081,
+      "difference": 3
+    },
+    {
+      "independent_measure_pair": "Text Color_No_Choice vs. Text Color_Choice",
+      "official_n": 2484,
+      "reconstructed_n": 2490,
+      "difference": 6
+    },
+    {
+      "independent_measure_pair": "Text vs. Video",
+      "official_n": 2492,
+      "reconstructed_n": 2498,
+      "difference": 6
+    },
+    {
+      "independent_measure_pair": "Video or Text_No_Choice vs. Video or Text_Choice",
+      "official_n": 3261,
+      "reconstructed_n": 3269,
+      "difference": 8
+    }
+  ],
+  "matched_normalized_learning_mae": 0.008577028520153459,
+  "matched_normalized_learning_max_abs": 0.5316607215281142,
+  "matched_assignment_completed_agreement": 1.0
+}

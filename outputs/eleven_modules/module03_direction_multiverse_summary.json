@@ -1,0 +1,119 @@
+{
+  "module": 3,
+  "status": "completed",
+  "uncertain_pairs": [
+    "PSAU6Y4 / Answer Only vs. Hint",
+    "PSAU6Y4 / Answer Only vs. Example",
+    "PSAU85Y / Answer Only vs. Example",
+    "PSATNB2 / Answer Only vs. Scaffolding",
+    "PSAU7GZ / Answer Only vs. Scaffolding",
+    "PSAU85Y / Answer Only vs. Scaffolding",
+    "PSATNB2 / Answer Only vs. Video Scaffolding",
+    "PSAU7GZ / Answer Only vs. Video Scaffolding"
+  ],
+  "main": {
+    "scenario": "main_recorded_direction",
+    "effect": 0.19712180763411832,
+    "se": 0.02696567148613123,
+    "ci_low": 0.14425809410415757,
+    "ci_high": 0.24998552116407907,
+    "p_value": 3.063138532565062e-13,
+    "n": 5366,
+    "k_pair": 19,
+    "k_experiment": 9
+  },
+  "all_flipped": {
+    "scenario": "all_uncertain_flipped",
+    "effect": 0.03099647125997159,
+    "se": 0.027096792159955113,
+    "ci_low": -0.022124292265664078,
+    "ci_high": 0.08411723478560726,
+    "p_value": 0.25270942935715024,
+    "n": 5366,
+    "k_pair": 19,
+    "k_experiment": 9
+  },
+  "tipping": [
+    {
+      "n_pairs_flipped": 0,
+      "draws": 670,
+      "mean_effect": 0.19712180763411705,
+      "min_effect": 0.19712180763411707,
+      "max_effect": 0.19712180763411707,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 1,
+      "draws": 1034,
+      "mean_effect": 0.1759666251750677,
+      "min_effect": 0.11298222396783489,
+      "max_effect": 0.20215379247375304,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 2,
+      "draws": 1064,
+      "mean_effect": 0.15763028841784782,
+      "min_effect": 0.08559988740775003,
+      "max_effect": 0.20372112225313802,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 3,
+      "draws": 972,
+      "mean_effect": 0.1335035279956487,
+      "min_effect": 0.06377694992561703,
+      "max_effect": 0.19524341164114617,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 4,
+      "draws": 769,
+      "mean_effect": 0.11129147377292643,
+      "min_effect": 0.04361204168860454,
+      "max_effect": 0.18450623720548434,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 5,
+      "draws": 613,
+      "mean_effect": 0.09282108029719587,
+      "min_effect": 0.03287486725294266,
+      "max_effect": 0.16434132896847184,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 6,
+      "draws": 484,
+      "mean_effect": 0.07066875652416398,
+      "min_effect": 0.024397156640950816,
+      "max_effect": 0.14251839148633882,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 7,
+      "draws": 296,
+      "mean_effect": 0.05070139688679123,
+      "min_effect": 0.025964486420335803,
+      "max_effect": 0.11513605492625395,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    },
+    {
+      "n_pairs_flipped": 8,
+      "draws": 100,
+      "mean_effect": 0.030996471259971802,
+      "min_effect": 0.030996471259971802,
+      "max_effect": 0.030996471259971802,
+      "positive_rate": 1.0,
+      "positive_rate_repeat": 1.0
+    }
+  ]
+}

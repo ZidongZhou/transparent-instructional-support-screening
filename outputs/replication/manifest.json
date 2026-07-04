@@ -1,0 +1,17 @@
+{
+  "data_file": "C:\\Users\\\u9996\u535a\u4e66\u753b\u9662\\Desktop\\\u6295\u7a3f\u8bba\u6587\\\u7b2c\u56db\u7bc7\u6295\u7a3f-\u64cd\u4f5c\u7a7a\u95f4\\Working_Source\\data\\osf_unpacked\\processed_experiment_data.csv",
+  "result_rows": 42,
+  "figures": [
+    "figures\\figure_2_mastery_learning.png",
+    "figures\\figure_3a_mastery_completion.png",
+    "figures\\figure_3b_mastery_learning_completed_only.png",
+    "figures\\figure_4_tutoring_vs_answer_only.png",
+    "figures\\figure_5_tutoring_by_prior_correctness.png",
+    "figures\\figure_6_other_instructional_interventions.png",
+    "figures\\figure_7_video_vs_text_by_tutoring.png"
+  ],
+  "tables": [
+    "tables\\all_model_results.csv",
+    "tables\\research_question_summary.csv"
+  ]
+}

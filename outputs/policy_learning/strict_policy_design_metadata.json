@@ -1,0 +1,15 @@
+{
+  "policy_design": "primary direction-confirmed sample; strict train/policy/evaluation split by student_id",
+  "cate_model_training": "train split only",
+  "policy_assignment": "fixed-budget top-k on held-out evaluation population; no evaluation outcomes used for assignment",
+  "random_baseline": "expected stochastic random allocation plus random replicate summary",
+  "primary_sample": "direction_confirmed_supported_only",
+  "n_primary": 3004,
+  "n_train": 1507,
+  "n_policy": 752,
+  "n_eval": 745,
+  "cate_method": "dr_rf",
+  "cate_col": "cate_strict_dr_rf",
+  "n_bootstrap": 300,
+  "n_random_reps": 1000
+}

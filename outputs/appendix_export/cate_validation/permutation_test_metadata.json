@@ -1,0 +1,10 @@
+{
+  "n_permutations": 500,
+  "empirical_p_value_upper_tail": 0.001996007984031936,
+  "budget": 0.2,
+  "estimator": "IPW",
+  "permutation_engine": "fixed_policy_evaluation_permutation",
+  "permutation_scheme": "within experiment_id x independent_measure_pair on evaluation split; fixed learned assignment; held-out IPW randomization inference",
+  "refit_cate_each_permutation": false,
+  "note": "Default full-run engine avoids the previous apparent hang by testing the fixed learned held-out assignment with stratified randomization inference. Use --refit-cate-each-permutation for the slower legacy algorithm."
+}

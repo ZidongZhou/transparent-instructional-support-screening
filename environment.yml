@@ -1,0 +1,17 @@
+name: assistments-support-screening
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - matplotlib
+  - openpyxl
+  - pytest
+  - pip
+  - pip:
+      - xgboost
+      - lightgbm

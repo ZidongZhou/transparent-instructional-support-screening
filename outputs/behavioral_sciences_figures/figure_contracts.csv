@@ -1,0 +1,8 @@
+figure,core_conclusion,archetype,evidence_role
+Figure1,The primary sample spans five richer-support families with explicitly ordinal implementation complexity.,quantitative grid,sample/taxonomy
+Figure2,The positive average effect is estimator-robust but heterogeneous across experiments.,quantitative grid,primary effect
+Figure3,Prior performance is the clearest interpretable moderator after multiplicity sensitivity.,quantitative grid,moderation
+Figure4,CATE ranking signal is weak and grouped validation is non-monotone.,quantitative grid,exploratory validation
+Figure5,Transparent low-prior rules remain competitive with ML ranking across fixed capacities.,quantitative grid,policy screening
+Figure6,Pairwise and permutation uncertainty do not support a strong ML-superiority claim.,quantitative grid,robustness
+Figure7,Cross-experiment transport is exploratory and equity trade-offs are scenario-based.,quantitative grid,transport/equity

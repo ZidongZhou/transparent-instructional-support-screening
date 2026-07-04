@@ -1,0 +1,11 @@
+This repository intentionally ships requirements.txt with broad lower bounds for portability.
+For manuscript reproduction, record the exact versions after installation with:
+
+python - <<'PY'
+import importlib.metadata as md
+for p in ['numpy','pandas','scipy','scikit-learn','statsmodels','matplotlib','pytest','xgboost','lightgbm']:
+    try: print(p, md.version(p))
+    except md.PackageNotFoundError: print(p, 'not installed')
+PY
+
+The formal run used by the manuscript should archive this output together with outputs/provenance_manifest.csv.

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Transparent Screening of Instructional Support Needs in Online Learning: Evidence from ASSISTments/E-TRIALS Experiments"
+message: "Please cite the manuscript and this Supplementary Code S1 archive when using these materials."
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Zidong
+  - family-names: Meng
+    given-names: Yue
+  - family-names: Gao
+    given-names: Kun
+  - family-names: Liu
+    given-names: Cheng
+year: 2026
+version: "1.0-submission-ready"

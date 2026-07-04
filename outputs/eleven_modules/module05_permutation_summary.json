@@ -1,0 +1,21 @@
+{
+  "module": 5,
+  "status": "completed",
+  "n_permutations": 500,
+  "observed_effect": {
+    "effect": 0.19712180763411832,
+    "se": 0.02696567148613123,
+    "ci_low": 0.14425809410415757,
+    "ci_high": 0.24998552116407907,
+    "p_value": 3.063138532565062e-13,
+    "n": 5366,
+    "k_pair": 19,
+    "k_experiment": 9
+  },
+  "null_mean": 0.0007127475878180246,
+  "null_2.5": -0.05480739768021781,
+  "null_97.5": 0.04991836216943225,
+  "right_tail_p": 0.001996007984031936,
+  "two_sided_p": 0.001996007984031936,
+  "judgment": "reasonable_randomization_signal"
+}
